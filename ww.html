@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pomelli | Travel & Discover</title>
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header / Navbar -->
+    <header class="header">
+        <div class="nav-container">
+            <div class="logo-area">
+                <i class="fa-solid fa-compass logo-icon"></i>
+                <span class="logo-text">Pomelli</span>
+            </div>
+
+            <!-- Desktop Nav -->
+            <nav class="desktop-nav">
+                <a href="#home" class="active">Home</a>
+                <a href="#destinations">Destinations</a>
+                <a href="#tours">Tours</a>
+                <a href="#guide">Travel Guide</a>
+                <a href="#blog">Blog</a>
+                <a href="#about">About Us</a>
+            </nav>
+
+            <div class="nav-right">
+                <button class="search-toggle-btn" id="search-toggle" aria-label="Search">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </button>
+                <button class="hamburger" id="hamburger-btn" aria-label="Menu">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Nav Menu -->
+        <div class="mobile-menu" id="mobile-menu">
+            <button class="close-menu" id="close-menu"><i class="fa-solid fa-xmark"></i></button>
+            <a href="#home" class="mobile-link">Home</a>
+            <a href="#destinations" class="mobile-link">Destinations</a>
+            <a href="#tours" class="mobile-link">Tours</a>
+            <a href="#guide" class="mobile-link">Travel Guide</a>
+            <a href="#blog" class="mobile-link">Blog</a>
+            <a href="#about" class="mobile-link">About Us</a>
+        </div>
+
+        <!-- Search Modal Overlay -->
+        <div class="search-modal" id="search-modal">
+            <div class="search-modal-content">
+                <button class="close-search" id="close-search"><i class="fa-solid fa-xmark"></i></button>
+                <h3>Qidiruv</h3>
+                <div class="search-input-group">
+                    <input type="text" placeholder="Qayerga sayohat qilmoqchisiz?" id="search-input">
+                    <button class="search-btn"><i class="fa-solid fa-search"></i> Qidirish</button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content animate-on-scroll">
+            <span class="hero-subtitle">EXPLORE THE WORLD</span>
+            <h1 class="hero-title">Discover Nature.<br>Find Your Escape.</h1>
+            <p class="hero-desc">Breathtaking journeys, unforgettable experiences, crafted just for you.</p>
+            <a href="#destinations" class="hero-btn">Explore Now <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+
+        <!-- Booking / Search Bar -->
+        <div class="container">
+            <div class="booking-bar animate-on-scroll">
+                <div class="booking-item">
+                    <i class="fa-solid fa-location-dot"></i>
+                    <div>
+                        <label>Where is?</label>
+                        <input type="text" placeholder="Any destination">
+                    </div>
+                </div>
+                <div class="booking-item">
+                    <i class="fa-solid fa-calendar-days"></i>
+                    <div>
+                        <label>Check in</label>
+                        <input type="text" placeholder="Add date">
+                    </div>
+                </div>
+                <div class="booking-item">
+                    <i class="fa-solid fa-calendar-days"></i>
+                    <div>
+                        <label>Check out</label>
+                        <input type="text" placeholder="Add date">
+                    </div>
+                </div>
+                <div class="booking-item">
+                    <i class="fa-solid fa-user"></i>
+                    <div>
+                        <label>Who?</label>
+                        <input type="text" placeholder="2 Travelers">
+                    </div>
+                </div>
+                <button class="booking-search-btn"><i class="fa-solid fa-magnifying-glass"></i> Search</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features-section">
+        <div class="container features-grid">
+            <div class="feature-card animate-on-scroll">
+                <i class="fa-solid fa-medal feature-icon"></i>
+                <div>
+                    <h4>Handpicked Destinations</h4>
+                    <p>Curated places just for you.</p>
+                </div>
+            </div>
+            <div class="feature-card animate-on-scroll">
+                <i class="fa-solid fa-tag feature-icon"></i>
+                <div>
+                    <h4>Best Price Guarantee</h4>
+                    <p>Best rates on the market.</p>
+                </div>
+            </div>
+            <div class="feature-card animate-on-scroll">
+                <i class="fa-solid fa-shield-halved feature-icon"></i>
+                <div>
+                    <h4>Safe & Trusted Travel</h4>
+                    <p>Your safety is our priority.</p>
+                </div>
+            </div>
+            <div class="feature-card animate-on-scroll">
+                <i class="fa-solid fa-headset feature-icon"></i>
+                <div>
+                    <h4>24/7 Customer Support</h4>
+                    <p>We're here to help you always.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Popular Destinations Section -->
+    <section id="destinations" class="destinations-section">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <h2>Popular Destinations</h2>
+                <a href="#" class="view-all">View All Destinations <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+
+            <!-- Rangsiz ikonli filtr tugmalari -->
+            <div class="category-tabs animate-on-scroll">
+                <button class="tab-btn active"><i class="fa-solid fa-mountain"></i> Adventure</button>
+                <button class="tab-btn"><i class="fa-solid fa-umbrella-beach"></i> Beach</button>
+                <button class="tab-btn"><i class="fa-solid fa-tree"></i> Nature</button>
+                <button class="tab-btn"><i class="fa-solid fa-landmark"></i> Culture</button>
+                <button class="tab-btn"><i class="fa-solid fa-heart"></i> Honeymoon</button>
+                <button class="tab-btn"><i class="fa-solid fa-users"></i> Family</button>
+            </div>
+
+            <div class="destinations-grid">
+                <div class="destination-card animate-on-scroll">
+                    <div class="card-img-wrap">
+                        <img src="https://images.unsplash.com/photo-1503614472-8c93d56e92ce?auto=format&fit=crop&w=800&q=80" alt="Banff">
+                        <span class="rating"><i class="fa-solid fa-star"></i> 4.9</span>
+                    </div>
+                    <div class="card-body">
+                        <div>
+                            <h4>Banff, Canada</h4>
+                            <p>Majestic Lakes & Mountains</p>
+                        </div>
+                        <div class="price">
+                            <span>From</span>
+                            <strong>$499</strong>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="destination-card animate-on-scroll">
+                    <div class="card-img-wrap">
+                        <img src="https://images.unsplash.com/photo-1514282401047-d79a71a590e8?auto=format&fit=crop&w=800&q=80" alt="Maldives">
+                        <span class="rating"><i class="fa-solid fa-star"></i> 4.7</span>
+                    </div>
+                    <div class="card-body">
+                        <div>
+                            <h4>Maldives</h4>
+                            <p>Tropical Paradise</p>
+                        </div>
+                        <div class="price">
+                            <span>From</span>
+                            <strong>$899</strong>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="destination-card animate-on-scroll">
+                    <div class="card-img-wrap">
+                        <img src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&w=800&q=80" alt="Kyoto">
+                        <span class="rating"><i class="fa-solid fa-star"></i> 4.8</span>
+                    </div>
+                    <div class="card-body">
+                        <div>
+                            <h4>Kyoto, Japan</h4>
+                            <p>Timeless Culture</p>
+                        </div>
+                        <div class="price">
+                            <span>From</span>
+                            <strong>$799</strong>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="destination-card animate-on-scroll">
+                    <div class="card-img-wrap">
+                        <img src="https://images.unsplash.com/photo-1504893524553-eefd5d4e5f6e?auto=format&fit=crop&w=800&q=80" alt="Iceland">
+                        <span class="rating"><i class="fa-solid fa-star"></i> 4.6</span>
+                    </div>
+                    <div class="card-body">
+                        <div>
+                            <h4>Iceland</h4>
+                            <p>Land of Fire & Ice</p>
+                        </div>
+                        <div class="price">
+                            <span>From</span>
+                            <strong>$749</strong>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Travel Stories & Guides -->
+    <section id="guide" class="guides-section">
+        <div class="container">
+            <div class="guides-header animate-on-scroll">
+                <div>
+                    <span class="subtitle">Need Inspiration?</span>
+                    <h2>Travel Stories & Guides</h2>
+                    <p>Get travel tips, destination guides, and inspiring stories from around the world.</p>
+                </div>
+                <a href="#" class="btn-outline">Read Travel Stories <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+
+            <div class="guides-grid">
+                <div class="guide-card animate-on-scroll">
+                    <img src="https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?auto=format&fit=crop&w=800&q=80" alt="Guide 1">
+                    <h4>10 Hidden Gems in Europe</h4>
+                </div>
+                <div class="guide-card animate-on-scroll">
+                    <img src="https://images.unsplash.com/photo-1527631746610-bca00a040d60?auto=format&fit=crop&w=800&q=80" alt="Guide 2">
+                    <h4>Packing Essentials for Every Trip</h4>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Special Offer Banner -->
+    <section class="banner-section">
+        <div class="container">
+            <div class="promo-banner animate-on-scroll">
+                <div class="promo-text">
+                    <span class="promo-tag">SPECIAL OFFER</span>
+                    <h2>Your Next Adventure Starts Here</h2>
+                    <p>Exclusive packages. Flexible bookings. Memories that last a lifetime.</p>
+                    <a href="#" class="promo-btn">Discover Packages <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+                <div class="promo-img">
+                    <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1000&q=80" alt="Adventure">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Bar -->
+    <section class="stats-section">
+        <div class="container stats-grid">
+            <div class="stat-item animate-on-scroll">
+                <h3>100+</h3>
+                <p>Destinations</p>
+            </div>
+            <div class="stat-item animate-on-scroll">
+                <h3>50K+</h3>
+                <p>Happy Travelers</p>
+            </div>
+            <div class="stat-item animate-on-scroll">
+                <h3>4.8</h3>
+                <p>Average Rating</p>
+            </div>
+            <div class="stat-item animate-on-scroll">
+                <h3>24/7</h3>
+                <p>Support</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="about" class="footer">
+        <div class="container footer-grid">
+            <div class="footer-col animate-on-scroll">
+                <div class="logo-area">
+                    <i class="fa-solid fa-compass logo-icon"></i>
+                    <span class="logo-text">Pomelli</span>
+                </div>
+                <p>We bring you closer to the world's most amazing places and unforgettable travel experiences.</p>
+            </div>
+            <div class="footer-col animate-on-scroll">
+                <h4>Company</h4>
+                <ul>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Careers</a></li>
+                    <li><a href="#">Press</a></li>
+                    <li><a href="#">Blog</a></li>
+                </ul>
+            </div>
+            <div class="footer-col animate-on-scroll">
+                <h4>Support</h4>
+                <ul>
+                    <li><a href="#">Help Center</a></li>
+                    <li><a href="#">FAQ</a></li>
+                    <li><a href="#">Terms & Conditions</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                </ul>
+            </div>
+            <div class="footer-col animate-on-scroll">
+                <h4>Top Destinations</h4>
+                <ul>
+                    <li><a href="#">Bali, Indonesia</a></li>
+                    <li><a href="#">Paris, France</a></li>
+                    <li><a href="#">New Zealand</a></li>
+                    <li><a href="#">Switzerland</a></li>
+                </ul>
+            </div>
+            <div class="footer-col newsletter animate-on-scroll">
+                <h4>Newsletter</h4>
+                <p>Subscribe for latest inspiration and exclusive deals.</p>
+                <form class="newsletter-form" onsubmit="event.preventDefault(); alert('Obuna bo\'ldingiz!');">
+                    <input type="email" placeholder="Enter your email" required>
+                    <button type="submit">Subscribe</button>
+                </form>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 Pomelli. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+</html>
